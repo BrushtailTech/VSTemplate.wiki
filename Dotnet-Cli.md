@@ -1,5 +1,39 @@
 # Getting Started
 
+Nuget Package Link: [https://www.nuget.org/packages/Brushtail.Enterprise.Template](https://www.nuget.org/packages/Brushtail.Enterprise.Template) <br />
+
+**1) Open Command Prompt**
+
+Type the Command
+```powershell
+dotnet new --install Brushtail.Enterprise.Template
+```
+![Image1.png](DotnetCli/Image1.png)<br />
+![Image2.png](DotnetCli/Image2.png)
+
+The template installed successfully.
+
+**2) Create a Project**
+
+Type the Command
+```powershell
+dotnet new enterprisecsharp -o EnterpriseApp1
+```
+![Image3.png](DotnetCli/Image3.png)<br />
+![Image4.png](DotnetCli/Image4.png)
+
+The project created successfully.
+
+**3) Navigate to Project created Location**
+
+![Image5.png](DotnetCli/Image5.png)
+
+**4) Open project in your favorite C# IDE**
+
+I am using Visual Studio Code
+
+![Image6.png](DotnetCli/Image6.png)
+
 # Release Notes
 **v1.0.5** - Xamarin Fomrs updated to 4.7.0.968 <br />
 **v1.0.4** - PanCake View Dependency resolved. <br />
