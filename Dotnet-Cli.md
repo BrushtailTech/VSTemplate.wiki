@@ -8,8 +8,8 @@ Type the Command
 ```powershell
 dotnet new --install Brushtail.Enterprise.Template
 ```
-![Image1.png](DotnetCli/Image1.png)<br />
-![Image2.png](DotnetCli/Image2.png)
+![Image1.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image1.png)<br />
+![Image2.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image2.png)
 
 The template installed successfully.
 
@@ -19,20 +19,20 @@ Type the Command
 ```powershell
 dotnet new enterprisecsharp -o EnterpriseApp1
 ```
-![Image3.png](DotnetCli/Image3.png)<br />
-![Image4.png](DotnetCli/Image4.png)
+![Image3.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image3.png)<br />
+![Image4.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image4.png)
 
 The project created successfully.
 
 **3) Navigate to Project created Location**
 
-![Image5.png](DotnetCli/Image5.png)
+![Image5.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image5.png)
 
 **4) Open project in your favorite C# IDE**
 
 I am using Visual Studio Code
 
-![Image6.png](DotnetCli/Image6.png)
+![Image6.png](https://raw.githubusercontent.com/wiki/BrushtailTech/VSTemplateDocumentation/DotnetCli/Image6.png)
 
 # Release Notes
 **v1.0.6** - Xamarin Fomrs updated to 4.7.0.968 <br />
