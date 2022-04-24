@@ -2,17 +2,11 @@
 
 #### [Click to Join our discord](https://discord.gg/UX4UfCB) to improve the plugin, ask related to the bugs, support other developers. Be happy, make the surrounding also happy.
 
-### Build Status
-
-Azure Repos sync with Github - [![Build status](https://dev.azure.com/brushtail/Xamarin%20Forms%20Template/_apis/build/status/Xamarin%20Forms%20Template%20Git%20Sync)](https://dev.azure.com/brushtailtech/Xamarin%20Forms%20Template/_build/latest?definitionId=27)
-
-Marketplace Publish - [![Build status](https://dev.azure.com/brushtail/Xamarin%20Forms%20Template/_apis/build/status/Xamarin%20Forms%20Template-Build)](https://dev.azure.com/brushtailtech/Xamarin%20Forms%20Template/_build/latest?definitionId=28)
-
 # Getting Started
 
 ## 1. Overview
 
-The xamarin.forms project template, that supports **Android, iOS, UWP, Tizen, WPF**. For backend, **ASP.NET Core** project is added. For testing, Xamarin Forms UI, backend testing project added. For next-generation, sample **machine learning** model generation and consume libraries are added. For feedback and ideas throw a mail to us. We are happy to collaborate with you.
+The Xamarin.forms project template, that supports **Android, iOS, UWP, Tizen, WPF**. For backend, **ASP.NET Core** project is added. For testing, Xamarin Forms UI, backend testing project added. For next-generation, sample **machine learning** model generation and consume libraries are added. For feedback and ideas throw a mail to us. We are happy to collaborate with you.
 
 ## 2. Installing Plugin
 
@@ -49,8 +43,8 @@ The xamarin.forms project template, that supports **Android, iOS, UWP, Tizen, WP
 
 For example, the Enterprise app you are going create is Calculator. Following project structure explanation: <br/>
 
-**Calculator.Core** -> .Net standard project for app domain functionality. <br/>
-<em><b>Place Data layer or logic inside Calculator.Core Solution Folder.</b></em>
+**Calculator.Core** -> .Net standard project for app domain functionality. <em><b>Place Data layer or logic inside Calculator.Core Solution Folder.</b></em> <br/>
+**Calculator.Core.UnitTest** -> .Net core xunit project for testing domain functionality. <br/>
 
 **Calculator.Desktop.WinForms** -> .Net Core project for Desktop WinForm Project. <br/>
 **Calculator.Desktop.WPF** -> .Net Core project for Desktop WPF Project. If you want Xamarin Forms link to WPF. <br/>
@@ -58,19 +52,17 @@ For example, the Enterprise app you are going create is Calculator. Following pr
 **Calculator.MLConsume** -> .Net core project for consuming ML.Net. <br/>
 **Calculator.MLTrain** -> .Net core project for training ML.Net model. <br/>
 
-**Calculator.Mobile.Shared** -> Project for Xamarin forms shared logic and UI. <br/>
+**Calculator.Mobile** -> Project for Xamarin forms shared logic and UI. <br/>
 **Calculator.Mobile.Android** -> Project for Xamarin forms android app. <br/>
 **Calculator.Mobile.iOS** -> Project for Xamarin forms iOS app. <br/>
 **Calculator.Mobile.UWP** -> Project for Xamarin forms UWP app. <br/>
 **Calculator.Mobile.Tizen** -> Project for Xamarin forms Tizen app. <br/>
 **Calculator.Mobile.WPF** -> Project for Xamarin forms WPF app. <br/>
-
-**Calculator.Core.UnitTest** -> .Net core xunit project for testing domain functionality. <br/>
-**Calculator.Web.UnitTest** -> .Net core xunit project for testing Web app functionality. <br/>
 **Calculator.Mobile.Shared.UITest** -> Project for testing Xamarin forms UI. <br/>
 
 **Calculator.Web** -> ASP.Net Core project for Web app and backend API. <br/>
 **Calculator.Web.Static** -> ASP.Net Core project for static Web app for User interface design. <br/>
+**Calculator.Web.UnitTest** -> .Net core xunit project for testing Web app functionality. <br/>
 
 # 5. Adobe XD Files
 
